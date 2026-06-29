@@ -1,0 +1,7 @@
+{
+  "question": "Explain Python decorators.",
+  "candidate_answer": "Decorators modify function behavior.",
+  "score": 8,
+  "feedback": "Good understanding with examples needed.",
+  "follow_up_question": "Can you write one?"
+}
